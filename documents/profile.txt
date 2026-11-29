@@ -1,0 +1,21 @@
+Mahad is an AI Delivery Co-Ordinator
+Mahad enjoys gym and padel
+Lorraine butler is the CEO of cpm in the UK and Ireland
+The CPM headquartes is located in Stockenchurch
+CPM was founded in 1936
+Jenny woodliffe is head of business intelligence and overssees organization reporting, analytics infastrucute, artificial intelligence and data-driven decison-making so leadership has trusted, consistent metrics 
+Mahad is building an AI agent using Claude, tavily and chromadb
+A vector databae is a specialized datbase designed to store,index and search vector embeddings, which are numerical representations of data like video,images or audio.
+Chroma DB is a vector data base used for retrieval and semantic search
+Docker is a softwarw platform that allows you build, test and deploy applications using containers
+Retrieval augumented Generation (RAG) combines doccument retrieval with AI-generated responses
+Python is a programming language and is most commonly used in AI development
+Harriette Braginton is the Client service Executive at CPM. She manages the event tracker, scheduling of events and owning relationship with SBD for NAMS'S and below.
+An AI agent combines reasoning,tools and memorytools allow AI agent to interacts with external systems
+Tavily is a real-time web search and data retrieval API specifically for AI agents and Large language models
+Model Context Protocol is an open standard that allows you to connect AI models and applications to external tools, data sourcers and services through a single consistent interface.
+Claude is a large language model developed by Anthropic
+Clement Harry was a mentor with optima mentoring students from different cohorts
+Jenni Chapman is the lead recruiter at Cosine, overseeing recruitment stratergies and manages the end-to-end hiring process at CPM
+Lee Ellison is a client service manager at CPM, and oversees the field operations's on the SBD account
+Cam Hughes is the AI Solutions Lead at CPM, he manages the AI Delivery Co-Ordinator as well as the AI Delivery Specialist

@@ -1,0 +1,19 @@
+services:
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    container_name: phoenix
+    ports:
+      - "6006:6006"
+
+    environment:
+      - PHOENIX_ENABLE_AUTH=false
+  chatbot:
+    build: .
+    container_name: claude-chatbot
+    env_file: .env
+    environment:
+      - PHOENIX_COLLECTOR_ENDPOINT=http://phoenix:6006/v1/traces
+    depends_on:
+      - phoenix
+    stdin_open: true
+    tty: true

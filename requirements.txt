@@ -1,0 +1,6 @@
+claude-agent-sdk
+chromadb
+tavily-python
+python-dotenv
+arize-phoenix-otel
+openinference-instrumentation-claude-agent-sdk
